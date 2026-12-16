@@ -1,0 +1,5420 @@
+{
+"d1s1": {
+"Operations": {
+"Line": [
+null,
+"100 kg/day",
+"500 kg/day",
+"1 t/day",
+"5 t/day",
+"10 t/day",
+"50 t/day",
+"100 t/day"
+],
+"Kg bought per day": [
+null,
+100,
+500,
+1000,
+5000,
+10000,
+50000,
+100000
+],
+"Kg sold per day": [
+null,
+92,
+460,
+920,
+4600,
+9200,
+46000,
+92000
+],
+"Revenue per day (= GMV, merchant model)": [
+null,
+2576,
+12880,
+25760,
+128800,
+257600,
+1288000,
+2576000
+],
+"Farmer procurement cost per day": [
+null,
+2300,
+11500,
+23000,
+115000,
+230000,
+1150000,
+2300000
+],
+"Gross profit per day": [
+null,
+276,
+1380,
+2760,
+13800,
+27600,
+138000,
+276000
+],
+"Gross margin %": [
+null,
+0.107142857142857,
+0.107142857142857,
+0.107142857142857,
+0.107142857142857,
+0.107142857142857,
+0.107142857142857,
+0.107142857142857
+],
+"memo: value of produce wasted": [
+null,
+184,
+920,
+1840,
+9200,
+18400,
+92000,
+184000
+],
+"Crates & packaging": [
+null,
+100,
+500,
+1000,
+5000,
+10000,
+50000,
+100000
+],
+"Grading & loading labour": [
+null,
+120,
+600,
+1200,
+6000,
+12000,
+60000,
+120000
+],
+"Vehicle used": [
+null,
+"1 t pickup",
+"1 t pickup",
+"1 t pickup",
+"4 t / 9 t mix",
+"4 t / 9 t mix",
+"4 t / 9 t mix",
+"4 t / 9 t mix"
+],
+"Own truck trips per day (0 = shared freight)": [
+null,
+1,
+1,
+1,
+1,
+2,
+6,
+12
+],
+"Transport cost per day": [
+null,
+3000,
+3000,
+3000,
+12000,
+19000,
+72000,
+139000
+],
+"Transport \u20b9 per kg sold": [
+null,
+32.6086956521739,
+6.52173913043478,
+3.26086956521739,
+2.60869565217391,
+2.06521739130435,
+1.56521739130435,
+1.51086956521739
+],
+"Contribution per day": [
+null,
+-2944,
+-2720,
+-2440,
+-9200,
+-13400,
+-44000,
+-83000
+],
+"Contribution per kg sold": [
+null,
+-32,
+-5.91304347826087,
+-2.65217391304348,
+-2,
+-1.45652173913043,
+-0.956521739130435,
+-0.902173913043478
+],
+"Contribution margin %": [
+null,
+-1.14285714285714,
+-0.211180124223603,
+-0.0947204968944099,
+-0.0714285714285714,
+-0.0520186335403727,
+-0.0341614906832298,
+-0.0322204968944099
+],
+"Fixed overhead per month, original design (input)": [
+null,
+15000,
+45000,
+120000,
+500000,
+900000,
+3500000,
+6500000
+],
+"Fixed overhead per month, lean redesign (input)": [
+null,
+10000,
+30000,
+60000,
+250000,
+450000,
+1800000,
+3200000
+],
+"Fixed overhead per month (active design)": [
+null,
+15000,
+45000,
+120000,
+500000,
+900000,
+3500000,
+6500000
+],
+"Fixed overhead per day": [
+null,
+576.923076923077,
+1730.76923076923,
+4615.38461538462,
+19230.7692307692,
+34615.3846153846,
+134615.384615385,
+250000
+],
+"EBITDA per day": [
+null,
+-3520.92307692308,
+-4450.76923076923,
+-7055.38461538462,
+-28430.7692307692,
+-48015.3846153846,
+-178615.384615385,
+-333000
+],
+"Revenue per month": [
+null,
+66976,
+334880,
+669760,
+3348800,
+6697600,
+33488000,
+66976000
+],
+"EBITDA per month": [
+null,
+-91544,
+-115720,
+-183440,
+-739200,
+-1248400,
+-4644000,
+-8658000
+],
+"Working capital tied up": [
+null,
+63480,
+317400,
+634800,
+3174000,
+6348000,
+31740000,
+63480000
+],
+"Crates capex": [
+null,
+4500,
+21000,
+42000,
+208500,
+417000,
+2083500,
+4167000
+],
+"Invested capital (WC + crates)": [
+null,
+67980,
+338400,
+676800,
+3382500,
+6765000,
+33823500,
+67647000
+],
+"Finance cost per month": [
+null,
+952.2,
+4761,
+9522,
+47610,
+95220,
+476100,
+952200
+],
+"Net cash profit per month (EBITDA \u2212 finance)": [
+null,
+-92496.2,
+-120481,
+-192962,
+-786810,
+-1343620,
+-5120100,
+-9610200
+],
+"Monthly cash burn (if negative)": [
+null,
+-92496.2,
+-120481,
+-192962,
+-786810,
+-1343620,
+-5120100,
+-9610200
+],
+"Return on invested capital (annual)": [
+null,
+-16.3276610767873,
+-4.27237588652482,
+-3.42131205673759,
+-2.79134368070953,
+-2.38336141906874,
+-1.81652401436871,
+-1.70476739544991
+],
+"Break-even kg/day with this vehicle & overhead": [
+null,
+6387.36263736262,
+8447.80219780217,
+13598.9010989011,
+55769.2307692306,
+95741.758241758,
+368956.043956043,
+694642.857142855
+]
+},
+"UnitEconomics": {
+"Sell price per kg sold": [
+null,
+28,
+null
+],
+"Revenue per kg BOUGHT (after wastage)": [
+null,
+25.76,
+null
+],
+"Less: farmer price": [
+null,
+-23,
+null
+],
+"Less: crates & packaging": [
+null,
+-1,
+null
+],
+"Less: grading & loading": [
+null,
+-1.2,
+null
+],
+"Less: transport per kg bought (1 t/day, active design)": [
+null,
+-3,
+null
+],
+"Contribution per kg bought (1 t/day)": [
+null,
+-2.44,
+null
+],
+"Contribution per kg bought (10 t/day)": [
+null,
+-1.34,
+null
+],
+"Buyer economics": [
+null,
+null,
+null
+],
+"Average buyer volume (kg/day)": [
+null,
+120,
+null
+],
+"Monthly contribution per buyer at 5 t/day scale": [
+null,
+-6240,
+null
+],
+"Buyer lifetime (months)": [
+null,
+8,
+null
+],
+"Lifetime value (contribution)": [
+null,
+-49920,
+null
+],
+"Cost to acquire one buyer (CAC)": [
+null,
+8000,
+null
+],
+"LTV / CAC": [
+null,
+-6.24,
+null
+],
+"CAC payback (months)": [
+null,
+"never",
+null
+],
+"Payment collection period (days)": [
+null,
+30,
+null
+],
+"Cash cycle (buyer days \u2212 farmer days)": [
+null,
+23,
+null
+]
+},
+"Sensitivity": {
+"Shock": [
+"Sell price \u00d7",
+"Buy price \u00d7",
+"Wastage +pp",
+"Fuel +%",
+"Buyer days +",
+"Volume \u00d7",
+"1 t/day: net \u20b9/month",
+"10 t/day: net \u20b9/month"
+],
+"Base (active scenario)": [
+1,
+1,
+0,
+0,
+0,
+1,
+-192962,
+-1343620
+],
+"Sell price \u221210%": [
+0.9,
+1,
+0,
+0,
+0,
+1,
+-258778.8,
+-2001788
+],
+"Sell price +10%": [
+1.1,
+1,
+0,
+0,
+0,
+1,
+-127145.2,
+-685452
+],
+"Procurement cost +10%": [
+1,
+1.1,
+0,
+0,
+0,
+1,
+-252555,
+-1939550
+],
+"Spoilage +5 points": [
+1,
+1,
+0.05,
+0,
+0,
+1,
+-228732,
+-1701320
+],
+"Fuel +20%": [
+1,
+1,
+0,
+0.2,
+0,
+1,
+-199202,
+-1383140
+],
+"Buyer pays 15 days later": [
+1,
+1,
+0,
+0,
+15,
+1,
+-198758,
+-1401580
+],
+"Demand \u221230% (same trucks)": [
+1,
+1,
+0,
+0,
+0,
+0.7,
+-194473.4,
+-1358734
+],
+"Bad week: price \u221210%, spoilage +5pp": [
+0.9,
+1,
+0.05,
+0,
+0,
+1,
+-290971.8,
+-2323718
+]
+},
+"Capital": {
+"Starting capital": [
+"Operating model",
+"Setup cost (scales, crates seed, pack point)",
+"Planned overhead / month",
+"Months of overhead held back",
+"Cash left for working capital",
+"Max kg/day the cash supports",
+"Realistic kg/day target",
+"What you can prove"
+],
+"50000": [
+"Brokered only: buyer pays farmer directly; we take commission. No inventory.",
+10000,
+10000,
+2,
+20000,
+"no WC needed",
+300,
+"One buyer, 10 paid deliveries, real wastage and handover-time data."
+],
+"100000": [
+"Brokered + a few merchant runs with prepaid or 7-day buyers.",
+20000,
+15000,
+3,
+35000,
+51.7394303735094,
+300,
+"Two buyers paying; first \u20b91 lakh revenue; per-kg cost sheet."
+],
+"500000": [
+"Merchant model, one cluster, hired 1 t pickup, 7-15 day buyer terms.",
+60000,
+45000,
+3,
+305000,
+450.872178969153,
+800,
+"Break-even on one truck route; fill rate \u2265 95%."
+],
+"1000000": [
+"Merchant model, one cluster + FPO top-up, 2 staff.",
+100000,
+120000,
+3,
+540000,
+798.265497191288,
+1200,
+"Positive contribution at ~1 t/day with 5-8 buyers."
+],
+"2500000": [
+"Two clusters, 4 t truck, field coordinator, simple software.",
+250000,
+250000,
+4,
+1250000,
+1847.83679905391,
+3000,
+"Repeatable cluster playbook; second cluster cheaper than first."
+],
+"10000000": [
+"Four clusters, 10 t/day, ops team, forecasting MVP, WC line.",
+800000,
+900000,
+6,
+3800000,
+5617.42386912388,
+10000,
+"Regional supplier with 40-70 buyers; data moat starts."
+],
+"Commission revenue at \u20b950k tier (brokered, 300 kg/day, per month):": [
+null,
+null,
+null,
+null,
+10920,
+null,
+null,
+null
+]
+},
+"FiveYear": {
+"Base-case kg bought per day (avg over year, input)": [
+null,
+600,
+3000,
+10000,
+25000,
+50000,
+null
+],
+"Kg bought per day (scenario)": [
+null,
+300,
+1500,
+5000,
+12500,
+25000,
+null
+],
+"Kg sold per year": [
+null,
+86112,
+430560,
+1435200,
+3588000,
+7176000,
+null
+],
+"GMV = merchant revenue": [
+null,
+2411136,
+12055680,
+40185600,
+100464000,
+200928000,
+null
+],
+"Farmers supplying (35% greenhouse, 65% FPO by kg)": [
+null,
+17,
+85,
+283,
+708,
+1417,
+null
+],
+"Service-fee revenue (Kheyti/sponsor-funded)": [
+null,
+0,
+0,
+0,
+0,
+0,
+null
+],
+"Total revenue": [
+null,
+2411136,
+12055680,
+40185600,
+100464000,
+200928000,
+null
+],
+"Farmer procurement cost": [
+null,
+2152800,
+10764000,
+35880000,
+89700000,
+179400000,
+null
+],
+"Gross profit": [
+null,
+258336,
+1291680,
+4305600,
+10764000,
+21528000,
+null
+],
+"Gross margin %": [
+null,
+0.107142857142857,
+0.107142857142857,
+0.107142857142857,
+0.107142857142857,
+0.107142857142857,
+null
+],
+"Transport \u20b9/kg sold (from Operations tier)": [
+null,
+3.26086956521739,
+2.60869565217391,
+2.06521739130435,
+1.56521739130435,
+1.56521739130435,
+null
+],
+"Packaging + grading + transport": [
+null,
+486720,
+2152800,
+6396000,
+14196000,
+28392000,
+null
+],
+"Contribution": [
+null,
+-228384,
+-861120,
+-2090400,
+-3432000,
+-6864000,
+null
+],
+"Contribution margin %": [
+null,
+-0.0947204968944099,
+-0.0714285714285714,
+-0.0520186335403727,
+-0.0341614906832298,
+-0.0341614906832298,
+null
+],
+"Fixed overhead, original design (input)": [
+null,
+1800000,
+6000000,
+16000000,
+32000000,
+55000000,
+null
+],
+"Fixed overhead, lean redesign (input)": [
+null,
+1000000,
+3500000,
+7500000,
+16000000,
+28000000,
+null
+],
+"Fixed overhead incl. team, tech, rent (active design)": [
+null,
+1800000,
+6000000,
+16000000,
+32000000,
+55000000,
+null
+],
+"EBITDA (\u2248 net profit before tax & interest)": [
+null,
+-2028384,
+-6861120,
+-18090400,
+-35432000,
+-61864000,
+null
+],
+"Working capital at year end": [
+null,
+190440,
+952200,
+3174000,
+7935000,
+15870000,
+null
+],
+"Finance cost on WC": [
+null,
+34279.2,
+171396,
+571320,
+1428300,
+2856600,
+null
+],
+"Net profit before tax": [
+null,
+-2062663.2,
+-7032516,
+-18661720,
+-36860300,
+-64720600,
+null
+],
+"Cumulative cash need (losses + WC)": [
+null,
+2253103.2,
+10047379.2,
+30930899.2,
+72552199.2,
+145207799.2,
+null
+],
+"Team size (input)": [
+null,
+3,
+10,
+35,
+80,
+150,
+null
+]
+},
+"Milestones": {
+"Annual revenue target": [
+null,
+10000000,
+100000000,
+1000000000,
+10000000000
+],
+"Kg SOLD per day needed": [
+null,
+1144.68864468864,
+11446.8864468864,
+114468.864468864,
+1144688.64468864
+],
+"Kg BOUGHT per day": [
+null,
+1244.22678770505,
+12442.2678770505,
+124422.678770505,
+1244226.78770505
+],
+"B2B buyers needed (at average volume)": [
+null,
+10,
+96,
+954,
+9540
+],
+"Greenhouses needed if 100% greenhouse supply": [
+null,
+125,
+1245,
+12443,
+124423
+],
+"Farmers needed at 35% greenhouse / 65% FPO mix": [
+null,
+71,
+706,
+7051,
+70507
+],
+"Clusters (\u2248300 farmers each)": [
+null,
+1,
+3,
+24,
+236
+],
+"9 t truck-trips per day": [
+null,
+1,
+2,
+14,
+139
+],
+"Gross profit per year (active scenario)": [
+null,
+1071428.57142857,
+10714285.7142857,
+107142857.142857,
+1071428571.42857
+],
+"Working capital required": [
+null,
+789835.164835165,
+7898351.64835165,
+78983516.4835165,
+789835164.835165
+],
+"Team size (estimate, input)": [
+null,
+4,
+15,
+90,
+600
+],
+"Geography (estimate)": [
+null,
+"1-2 clusters near Hyderabad",
+"Hyderabad metro, 4-6 clusters",
+"Telangana + 2 more metros",
+"6-10 states; comparable to Ninjacart today"
+],
+"Reality check: Ninjacart reported \u20b91,634 Cr operating revenue and a \u20b9256 Cr loss in FY25 (PTI, 26 Dec 2025). Scale alone does not make this profitable.": [
+null,
+null,
+null,
+null,
+null
+]
+},
+"errors": []
+},
+"d1s2": {
+"Operations": {
+"Line": [
+null,
+"100 kg/day",
+"500 kg/day",
+"1 t/day",
+"5 t/day",
+"10 t/day",
+"50 t/day",
+"100 t/day"
+],
+"Kg bought per day": [
+null,
+100,
+500,
+1000,
+5000,
+10000,
+50000,
+100000
+],
+"Kg sold per day": [
+null,
+94,
+470,
+940,
+4700,
+9400,
+47000,
+94000
+],
+"Revenue per day (= GMV, merchant model)": [
+null,
+2820,
+14100,
+28200,
+141000,
+282000,
+1410000,
+2820000
+],
+"Farmer procurement cost per day": [
+null,
+2200,
+11000,
+22000,
+110000,
+220000,
+1100000,
+2200000
+],
+"Gross profit per day": [
+null,
+620,
+3100,
+6200,
+31000,
+62000,
+310000,
+620000
+],
+"Gross margin %": [
+null,
+0.219858156028369,
+0.219858156028369,
+0.219858156028369,
+0.219858156028369,
+0.219858156028369,
+0.219858156028369,
+0.219858156028369
+],
+"memo: value of produce wasted": [
+null,
+132,
+660,
+1320,
+6600,
+13200,
+66000,
+132000
+],
+"Crates & packaging": [
+null,
+80,
+400,
+800,
+4000,
+8000,
+40000,
+80000
+],
+"Grading & loading labour": [
+null,
+90,
+450,
+900,
+4500,
+9000,
+45000,
+90000
+],
+"Vehicle used": [
+null,
+"1 t pickup",
+"1 t pickup",
+"1 t pickup",
+"4 t / 9 t mix",
+"4 t / 9 t mix",
+"4 t / 9 t mix",
+"4 t / 9 t mix"
+],
+"Own truck trips per day (0 = shared freight)": [
+null,
+1,
+1,
+1,
+1,
+2,
+6,
+12
+],
+"Transport cost per day": [
+null,
+2800,
+2800,
+2800,
+11000,
+17500,
+66000,
+127500
+],
+"Transport \u20b9 per kg sold": [
+null,
+29.7872340425532,
+5.95744680851064,
+2.97872340425532,
+2.34042553191489,
+1.86170212765957,
+1.40425531914894,
+1.3563829787234
+],
+"Contribution per day": [
+null,
+-2350,
+-550,
+1700,
+11500,
+27500,
+159000,
+322500
+],
+"Contribution per kg sold": [
+null,
+-25,
+-1.17021276595745,
+1.80851063829787,
+2.4468085106383,
+2.92553191489362,
+3.38297872340426,
+3.43085106382979
+],
+"Contribution margin %": [
+null,
+-0.833333333333333,
+-0.0390070921985816,
+0.0602836879432624,
+0.0815602836879433,
+0.0975177304964539,
+0.112765957446809,
+0.11436170212766
+],
+"Fixed overhead per month, original design (input)": [
+null,
+15000,
+45000,
+120000,
+500000,
+900000,
+3500000,
+6500000
+],
+"Fixed overhead per month, lean redesign (input)": [
+null,
+10000,
+30000,
+60000,
+250000,
+450000,
+1800000,
+3200000
+],
+"Fixed overhead per month (active design)": [
+null,
+15000,
+45000,
+120000,
+500000,
+900000,
+3500000,
+6500000
+],
+"Fixed overhead per day": [
+null,
+576.923076923077,
+1730.76923076923,
+4615.38461538462,
+19230.7692307692,
+34615.3846153846,
+134615.384615385,
+250000
+],
+"EBITDA per day": [
+null,
+-2926.92307692308,
+-2280.76923076923,
+-2915.38461538462,
+-7730.76923076923,
+-7115.38461538462,
+24384.6153846154,
+72500
+],
+"Revenue per month": [
+null,
+73320,
+366600,
+733200,
+3666000,
+7332000,
+36660000,
+73320000
+],
+"EBITDA per month": [
+null,
+-76100,
+-59300,
+-75800,
+-201000,
+-185000,
+634000,
+1885000
+],
+"Working capital tied up": [
+null,
+29100,
+145500,
+291000,
+1455000,
+2910000,
+14550000,
+29100000
+],
+"Crates capex": [
+null,
+4500,
+21000,
+42000,
+208500,
+417000,
+2083500,
+4167000
+],
+"Invested capital (WC + crates)": [
+null,
+33600,
+166500,
+333000,
+1663500,
+3327000,
+16633500,
+33267000
+],
+"Finance cost per month": [
+null,
+436.5,
+2182.5,
+4365,
+21825,
+43650,
+218250,
+436500
+],
+"Net cash profit per month (EBITDA \u2212 finance)": [
+null,
+-76536.5,
+-61482.5,
+-80165,
+-222825,
+-228650,
+415750,
+1448500
+],
+"Monthly cash burn (if negative)": [
+null,
+-76536.5,
+-61482.5,
+-80165,
+-222825,
+-228650,
+0,
+0
+],
+"Return on invested capital (annual)": [
+null,
+-27.3344642857143,
+-4.43117117117117,
+-2.88882882882883,
+-1.60739404869252,
+-0.824706943192065,
+0.299936874380016,
+0.522499774551357
+],
+"Break-even kg/day with this vehicle & overhead": [
+null,
+750.427350427351,
+1006.83760683761,
+1647.86324786325,
+6717.94871794872,
+11581.1965811966,
+44581.1965811966,
+83888.8888888889
+]
+},
+"UnitEconomics": {
+"Sell price per kg sold": [
+null,
+30,
+null
+],
+"Revenue per kg BOUGHT (after wastage)": [
+null,
+28.2,
+null
+],
+"Less: farmer price": [
+null,
+-22,
+null
+],
+"Less: crates & packaging": [
+null,
+-0.8,
+null
+],
+"Less: grading & loading": [
+null,
+-0.9,
+null
+],
+"Less: transport per kg bought (1 t/day, active design)": [
+null,
+-2.8,
+null
+],
+"Contribution per kg bought (1 t/day)": [
+null,
+1.7,
+null
+],
+"Contribution per kg bought (10 t/day)": [
+null,
+2.75,
+null
+],
+"Buyer economics": [
+null,
+null,
+null
+],
+"Average buyer volume (kg/day)": [
+null,
+150,
+null
+],
+"Monthly contribution per buyer at 5 t/day scale": [
+null,
+9542.55319148936,
+null
+],
+"Buyer lifetime (months)": [
+null,
+14,
+null
+],
+"Lifetime value (contribution)": [
+null,
+133595.744680851,
+null
+],
+"Cost to acquire one buyer (CAC)": [
+null,
+5000,
+null
+],
+"LTV / CAC": [
+null,
+26.7191489361702,
+null
+],
+"CAC payback (months)": [
+null,
+0.52396878483835,
+null
+],
+"Payment collection period (days)": [
+null,
+15,
+null
+],
+"Cash cycle (buyer days \u2212 farmer days)": [
+null,
+8,
+null
+]
+},
+"Sensitivity": {
+"Shock": [
+"Sell price \u00d7",
+"Buy price \u00d7",
+"Wastage +pp",
+"Fuel +%",
+"Buyer days +",
+"Volume \u00d7",
+"1 t/day: net \u20b9/month",
+"10 t/day: net \u20b9/month"
+],
+"Base (active scenario)": [
+1,
+1,
+0,
+0,
+0,
+1,
+-80165,
+-228650
+],
+"Sell price \u221210%": [
+0.9,
+1,
+0,
+0,
+0,
+1,
+-152850.5,
+-955505
+],
+"Sell price +10%": [
+1.1,
+1,
+0,
+0,
+0,
+1,
+-7479.4999999999,
+498205
+],
+"Procurement cost +10%": [
+1,
+1.1,
+0,
+0,
+0,
+1,
+-137167,
+-798670.000000001
+],
+"Spoilage +5 points": [
+1,
+1,
+0.05,
+0,
+0,
+1,
+-118827.5,
+-615275
+],
+"Fuel +20%": [
+1,
+1,
+0,
+0.2,
+0,
+1,
+-85989,
+-265050
+],
+"Buyer pays 15 days later": [
+1,
+1,
+0,
+0,
+15,
+1,
+-86510,
+-292100
+],
+"Demand \u221230% (same trucks)": [
+1,
+1,
+0,
+0,
+0,
+0.7,
+-113955.5,
+-566555
+],
+"Bad week: price \u221210%, spoilage +5pp": [
+0.9,
+1,
+0.05,
+0,
+0,
+1,
+-187646.75,
+-1303467.5
+]
+},
+"Capital": {
+"Starting capital": [
+"Operating model",
+"Setup cost (scales, crates seed, pack point)",
+"Planned overhead / month",
+"Months of overhead held back",
+"Cash left for working capital",
+"Max kg/day the cash supports",
+"Realistic kg/day target",
+"What you can prove"
+],
+"50000": [
+"Brokered only: buyer pays farmer directly; we take commission. No inventory.",
+10000,
+10000,
+2,
+20000,
+"no WC needed",
+300,
+"One buyer, 10 paid deliveries, real wastage and handover-time data."
+],
+"100000": [
+"Brokered + a few merchant runs with prepaid or 7-day buyers.",
+20000,
+15000,
+3,
+35000,
+105.210420841683,
+300,
+"Two buyers paying; first \u20b91 lakh revenue; per-kg cost sheet."
+],
+"500000": [
+"Merchant model, one cluster, hired 1 t pickup, 7-15 day buyer terms.",
+60000,
+45000,
+3,
+305000,
+916.833667334669,
+800,
+"Break-even on one truck route; fill rate \u2265 95%."
+],
+"1000000": [
+"Merchant model, one cluster + FPO top-up, 2 staff.",
+100000,
+120000,
+3,
+540000,
+1623.24649298597,
+1200,
+"Positive contribution at ~1 t/day with 5-8 buyers."
+],
+"2500000": [
+"Two clusters, 4 t truck, field coordinator, simple software.",
+250000,
+250000,
+4,
+1250000,
+3757.51503006012,
+3000,
+"Repeatable cluster playbook; second cluster cheaper than first."
+],
+"10000000": [
+"Four clusters, 10 t/day, ops team, forecasting MVP, WC line.",
+800000,
+900000,
+6,
+3800000,
+11422.8456913828,
+10000,
+"Regional supplier with 40-70 buyers; data moat starts."
+],
+"Commission revenue at \u20b950k tier (brokered, 300 kg/day, per month):": [
+null,
+null,
+null,
+null,
+14040,
+null,
+null,
+null
+]
+},
+"FiveYear": {
+"Base-case kg bought per day (avg over year, input)": [
+null,
+600,
+3000,
+10000,
+25000,
+50000,
+null
+],
+"Kg bought per day (scenario)": [
+null,
+600,
+3000,
+10000,
+25000,
+50000,
+null
+],
+"Kg sold per year": [
+null,
+175968,
+879840,
+2932800,
+7332000,
+14664000,
+null
+],
+"GMV = merchant revenue": [
+null,
+5279040,
+26395200,
+87984000,
+219960000,
+439920000,
+null
+],
+"Farmers supplying (35% greenhouse, 65% FPO by kg)": [
+null,
+27,
+136,
+454,
+1135,
+2271,
+null
+],
+"Service-fee revenue (Kheyti/sponsor-funded)": [
+null,
+10500,
+52500,
+175000,
+437500,
+875000,
+null
+],
+"Total revenue": [
+null,
+5289540,
+26447700,
+88159000,
+220397500,
+440795000,
+null
+],
+"Farmer procurement cost": [
+null,
+4118400,
+20592000,
+68640000,
+171600000,
+343200000,
+null
+],
+"Gross profit": [
+null,
+1171140,
+5855700,
+19519000,
+48797500,
+97595000,
+null
+],
+"Gross margin %": [
+null,
+0.221406776392654,
+0.221406776392654,
+0.221406776392654,
+0.221406776392654,
+0.221406776392654,
+null
+],
+"Transport \u20b9/kg sold (from Operations tier)": [
+null,
+2.97872340425532,
+2.34042553191489,
+1.86170212765957,
+1.40425531914894,
+1.40425531914894,
+null
+],
+"Packaging + grading + transport": [
+null,
+842400,
+3650400,
+10764000,
+23556000,
+47112000,
+null
+],
+"Contribution": [
+null,
+328740,
+2205300,
+8755000,
+25241500,
+50483000,
+null
+],
+"Contribution margin %": [
+null,
+0.0621490715638789,
+0.0833834322077156,
+0.0993092026905931,
+0.114527161152009,
+0.114527161152009,
+null
+],
+"Fixed overhead, original design (input)": [
+null,
+1800000,
+6000000,
+16000000,
+32000000,
+55000000,
+null
+],
+"Fixed overhead, lean redesign (input)": [
+null,
+1000000,
+3500000,
+7500000,
+16000000,
+28000000,
+null
+],
+"Fixed overhead incl. team, tech, rent (active design)": [
+null,
+1800000,
+6000000,
+16000000,
+32000000,
+55000000,
+null
+],
+"EBITDA (\u2248 net profit before tax & interest)": [
+null,
+-1471260,
+-3794700,
+-7245000,
+-6758500,
+-4517000,
+null
+],
+"Working capital at year end": [
+null,
+174600,
+873000,
+2910000,
+7275000,
+14550000,
+null
+],
+"Finance cost on WC": [
+null,
+31428,
+157140,
+523800,
+1309500,
+2619000,
+null
+],
+"Net profit before tax": [
+null,
+-1502688,
+-3951840,
+-7768800,
+-8068000,
+-7136000,
+null
+],
+"Cumulative cash need (losses + WC)": [
+null,
+1677288,
+6327528,
+16133328,
+28566328,
+42977328,
+null
+],
+"Team size (input)": [
+null,
+3,
+10,
+35,
+80,
+150,
+null
+]
+},
+"Milestones": {
+"Annual revenue target": [
+null,
+10000000,
+100000000,
+1000000000,
+10000000000
+],
+"Kg SOLD per day needed": [
+null,
+1068.37606837607,
+10683.7606837607,
+106837.606837607,
+1068376.06837607
+],
+"Kg BOUGHT per day": [
+null,
+1136.57028550646,
+11365.7028550646,
+113657.028550646,
+1136570.28550646
+],
+"B2B buyers needed (at average volume)": [
+null,
+8,
+72,
+713,
+7123
+],
+"Greenhouses needed if 100% greenhouse supply": [
+null,
+95,
+948,
+9472,
+94715
+],
+"Farmers needed at 35% greenhouse / 65% FPO mix": [
+null,
+52,
+517,
+5162,
+51620
+],
+"Clusters (\u2248300 farmers each)": [
+null,
+1,
+2,
+18,
+173
+],
+"9 t truck-trips per day": [
+null,
+1,
+2,
+13,
+127
+],
+"Gross profit per year (active scenario)": [
+null,
+2198581.56028369,
+21985815.6028369,
+219858156.028369,
+2198581560.28369
+],
+"Working capital required": [
+null,
+330741.953082379,
+3307419.53082379,
+33074195.3082379,
+330741953.082379
+],
+"Team size (estimate, input)": [
+null,
+4,
+15,
+90,
+600
+],
+"Geography (estimate)": [
+null,
+"1-2 clusters near Hyderabad",
+"Hyderabad metro, 4-6 clusters",
+"Telangana + 2 more metros",
+"6-10 states; comparable to Ninjacart today"
+],
+"Reality check: Ninjacart reported \u20b91,634 Cr operating revenue and a \u20b9256 Cr loss in FY25 (PTI, 26 Dec 2025). Scale alone does not make this profitable.": [
+null,
+null,
+null,
+null,
+null
+]
+},
+"errors": []
+},
+"d1s3": {
+"Operations": {
+"Line": [
+null,
+"100 kg/day",
+"500 kg/day",
+"1 t/day",
+"5 t/day",
+"10 t/day",
+"50 t/day",
+"100 t/day"
+],
+"Kg bought per day": [
+null,
+100,
+500,
+1000,
+5000,
+10000,
+50000,
+100000
+],
+"Kg sold per day": [
+null,
+96,
+480,
+960,
+4800,
+9600,
+48000,
+96000
+],
+"Revenue per day (= GMV, merchant model)": [
+null,
+3072,
+15360,
+30720,
+153600,
+307200,
+1536000,
+3072000
+],
+"Farmer procurement cost per day": [
+null,
+2100,
+10500,
+21000,
+105000,
+210000,
+1050000,
+2100000
+],
+"Gross profit per day": [
+null,
+972,
+4860,
+9720,
+48600,
+97200,
+486000,
+972000
+],
+"Gross margin %": [
+null,
+0.31640625,
+0.31640625,
+0.31640625,
+0.31640625,
+0.31640625,
+0.31640625,
+0.31640625
+],
+"memo: value of produce wasted": [
+null,
+84,
+420,
+840,
+4200,
+8400,
+42000,
+84000
+],
+"Crates & packaging": [
+null,
+60,
+300,
+600,
+3000,
+6000,
+30000,
+60000
+],
+"Grading & loading labour": [
+null,
+70,
+350,
+700,
+3500,
+7000,
+35000,
+70000
+],
+"Vehicle used": [
+null,
+"1 t pickup",
+"1 t pickup",
+"1 t pickup",
+"4 t / 9 t mix",
+"4 t / 9 t mix",
+"4 t / 9 t mix",
+"4 t / 9 t mix"
+],
+"Own truck trips per day (0 = shared freight)": [
+null,
+1,
+1,
+1,
+1,
+2,
+6,
+12
+],
+"Transport cost per day": [
+null,
+2600,
+2600,
+2600,
+10000,
+16000,
+60000,
+116000
+],
+"Transport \u20b9 per kg sold": [
+null,
+27.0833333333333,
+5.41666666666667,
+2.70833333333333,
+2.08333333333333,
+1.66666666666667,
+1.25,
+1.20833333333333
+],
+"Contribution per day": [
+null,
+-1758,
+1610,
+5820,
+32100,
+68200,
+361000,
+726000
+],
+"Contribution per kg sold": [
+null,
+-18.3125,
+3.35416666666667,
+6.0625,
+6.6875,
+7.10416666666667,
+7.52083333333333,
+7.5625
+],
+"Contribution margin %": [
+null,
+-0.572265625,
+0.104817708333333,
+0.189453125,
+0.208984375,
+0.222005208333333,
+0.235026041666667,
+0.236328125
+],
+"Fixed overhead per month, original design (input)": [
+null,
+15000,
+45000,
+120000,
+500000,
+900000,
+3500000,
+6500000
+],
+"Fixed overhead per month, lean redesign (input)": [
+null,
+10000,
+30000,
+60000,
+250000,
+450000,
+1800000,
+3200000
+],
+"Fixed overhead per month (active design)": [
+null,
+15000,
+45000,
+120000,
+500000,
+900000,
+3500000,
+6500000
+],
+"Fixed overhead per day": [
+null,
+576.923076923077,
+1730.76923076923,
+4615.38461538462,
+19230.7692307692,
+34615.3846153846,
+134615.384615385,
+250000
+],
+"EBITDA per day": [
+null,
+-2334.92307692308,
+-120.769230769231,
+1204.61538461538,
+12869.2307692308,
+33584.6153846154,
+226384.615384615,
+476000
+],
+"Revenue per month": [
+null,
+79872,
+399360,
+798720,
+3993600,
+7987200,
+39936000,
+79872000
+],
+"EBITDA per month": [
+null,
+-60708,
+-3140,
+31320,
+334600,
+873200,
+5886000,
+12376000
+],
+"Working capital tied up": [
+null,
+8904,
+44520,
+89040,
+445200,
+890400,
+4452000,
+8904000
+],
+"Crates capex": [
+null,
+4500,
+21000,
+42000,
+208500,
+417000,
+2083500,
+4167000
+],
+"Invested capital (WC + crates)": [
+null,
+13404,
+65520,
+131040,
+653700,
+1307400,
+6535500,
+13071000
+],
+"Finance cost per month": [
+null,
+133.56,
+667.8,
+1335.6,
+6678,
+13356,
+66780,
+133560
+],
+"Net cash profit per month (EBITDA \u2212 finance)": [
+null,
+-60841.56,
+-3807.8,
+29984.4,
+327922,
+859844,
+5819220,
+12242440
+],
+"Monthly cash burn (if negative)": [
+null,
+-60841.56,
+-3807.8,
+0,
+0,
+0,
+0,
+0
+],
+"Return on invested capital (annual)": [
+null,
+-54.4687197851388,
+-0.697399267399267,
+2.74582417582418,
+6.01967875172097,
+7.89209729233593,
+10.6848198301584,
+11.2393298140923
+],
+"Break-even kg/day with this vehicle & overhead": [
+null,
+377.306778731957,
+514.343139046227,
+856.934039831902,
+3471.58779462818,
+6011.32833911931,
+23113.4661063402,
+43467.9334916865
+]
+},
+"UnitEconomics": {
+"Sell price per kg sold": [
+null,
+32,
+null
+],
+"Revenue per kg BOUGHT (after wastage)": [
+null,
+30.72,
+null
+],
+"Less: farmer price": [
+null,
+-21,
+null
+],
+"Less: crates & packaging": [
+null,
+-0.6,
+null
+],
+"Less: grading & loading": [
+null,
+-0.7,
+null
+],
+"Less: transport per kg bought (1 t/day, active design)": [
+null,
+-2.6,
+null
+],
+"Contribution per kg bought (1 t/day)": [
+null,
+5.82,
+null
+],
+"Contribution per kg bought (10 t/day)": [
+null,
+6.82,
+null
+],
+"Buyer economics": [
+null,
+null,
+null
+],
+"Average buyer volume (kg/day)": [
+null,
+200,
+null
+],
+"Monthly contribution per buyer at 5 t/day scale": [
+null,
+34775,
+null
+],
+"Buyer lifetime (months)": [
+null,
+24,
+null
+],
+"Lifetime value (contribution)": [
+null,
+834600,
+null
+],
+"Cost to acquire one buyer (CAC)": [
+null,
+3000,
+null
+],
+"LTV / CAC": [
+null,
+278.2,
+null
+],
+"CAC payback (months)": [
+null,
+0.0862688713156003,
+null
+],
+"Payment collection period (days)": [
+null,
+7,
+null
+],
+"Cash cycle (buyer days \u2212 farmer days)": [
+null,
+0,
+null
+]
+},
+"Sensitivity": {
+"Shock": [
+"Sell price \u00d7",
+"Buy price \u00d7",
+"Wastage +pp",
+"Fuel +%",
+"Buyer days +",
+"Volume \u00d7",
+"1 t/day: net \u20b9/month",
+"10 t/day: net \u20b9/month"
+],
+"Base (active scenario)": [
+1,
+1,
+0,
+0,
+0,
+1,
+29984.4,
+859844
+],
+"Sell price \u221210%": [
+0.9,
+1,
+0,
+0,
+0,
+1,
+-49565.04,
+64349.6
+],
+"Sell price +10%": [
+1.1,
+1,
+0,
+0,
+0,
+1,
+109533.84,
+1655338.4
+],
+"Procurement cost +10%": [
+1,
+1.1,
+0,
+0,
+0,
+1,
+-24426.6000000001,
+315733.999999999
+],
+"Spoilage +5 points": [
+1,
+1,
+0.05,
+0,
+0,
+1,
+-11447.6,
+445524
+],
+"Fuel +20%": [
+1,
+1,
+0,
+0.2,
+0,
+1,
+24576.4,
+826564
+],
+"Buyer pays 15 days later": [
+1,
+1,
+0,
+0,
+15,
+1,
+23072.4,
+790724
+],
+"Demand \u221230% (same trucks)": [
+1,
+1,
+0,
+0,
+0,
+0.7,
+-35290.92,
+207090.8
+],
+"Bad week: price \u221210%, spoilage +5pp": [
+0.9,
+1,
+0.05,
+0,
+0,
+1,
+-86853.84,
+-308538.4
+]
+},
+"Capital": {
+"Starting capital": [
+"Operating model",
+"Setup cost (scales, crates seed, pack point)",
+"Planned overhead / month",
+"Months of overhead held back",
+"Cash left for working capital",
+"Max kg/day the cash supports",
+"Realistic kg/day target",
+"What you can prove"
+],
+"50000": [
+"Brokered only: buyer pays farmer directly; we take commission. No inventory.",
+10000,
+10000,
+2,
+20000,
+"no WC needed",
+300,
+"One buyer, 10 paid deliveries, real wastage and handover-time data."
+],
+"100000": [
+"Brokered + a few merchant runs with prepaid or 7-day buyers.",
+20000,
+15000,
+3,
+35000,
+267.775170866061,
+300,
+"Two buyers paying; first \u20b91 lakh revenue; per-kg cost sheet."
+],
+"500000": [
+"Merchant model, one cluster, hired 1 t pickup, 7-15 day buyer terms.",
+60000,
+45000,
+3,
+305000,
+2333.46934611854,
+800,
+"Break-even on one truck route; fill rate \u2265 95%."
+],
+"1000000": [
+"Merchant model, one cluster + FPO top-up, 2 staff.",
+100000,
+120000,
+3,
+540000,
+4131.38835050495,
+1200,
+"Positive contribution at ~1 t/day with 5-8 buyers."
+],
+"2500000": [
+"Two clusters, 4 t truck, field coordinator, simple software.",
+250000,
+250000,
+4,
+1250000,
+9563.39895950219,
+3000,
+"Repeatable cluster playbook; second cluster cheaper than first."
+],
+"10000000": [
+"Four clusters, 10 t/day, ops team, forecasting MVP, WC line.",
+800000,
+900000,
+6,
+3800000,
+29072.7328368867,
+10000,
+"Regional supplier with 40-70 buyers; data moat starts."
+],
+"Commission revenue at \u20b950k tier (brokered, 300 kg/day, per month):": [
+null,
+null,
+null,
+null,
+19968,
+null,
+null,
+null
+]
+},
+"FiveYear": {
+"Base-case kg bought per day (avg over year, input)": [
+null,
+600,
+3000,
+10000,
+25000,
+50000,
+null
+],
+"Kg bought per day (scenario)": [
+null,
+960,
+4800,
+16000,
+40000,
+80000,
+null
+],
+"Kg sold per year": [
+null,
+287539.2,
+1437696,
+4792320,
+11980800,
+23961600,
+null
+],
+"GMV = merchant revenue": [
+null,
+9201254.4,
+46006272,
+153354240,
+383385600,
+766771200,
+null
+],
+"Farmers supplying (35% greenhouse, 65% FPO by kg)": [
+null,
+35,
+174,
+581,
+1453,
+2907,
+null
+],
+"Service-fee revenue (Kheyti/sponsor-funded)": [
+null,
+26880,
+134400,
+448000,
+1120000,
+2240000,
+null
+],
+"Total revenue": [
+null,
+9228134.4,
+46140672,
+153802240,
+384505600,
+769011200,
+null
+],
+"Farmer procurement cost": [
+null,
+6289920,
+31449600,
+104832000,
+262080000,
+524160000,
+null
+],
+"Gross profit": [
+null,
+2938214.4,
+14691072,
+48970240,
+122425600,
+244851200,
+null
+],
+"Gross margin %": [
+null,
+0.318397443366234,
+0.318397443366234,
+0.318397443366234,
+0.318397443366234,
+0.318397443366234,
+null
+],
+"Transport \u20b9/kg sold (from Operations tier)": [
+null,
+2.70833333333333,
+2.08333333333333,
+1.66666666666667,
+1.25,
+1.25,
+null
+],
+"Packaging + grading + transport": [
+null,
+1168128,
+4942080,
+14476800,
+31200000,
+62400000,
+null
+],
+"Contribution": [
+null,
+1770086.4,
+9748992,
+34493440,
+91225600,
+182451200,
+null
+],
+"Contribution margin %": [
+null,
+0.191814111419964,
+0.211288470180928,
+0.224271376021572,
+0.237254281862215,
+0.237254281862215,
+null
+],
+"Fixed overhead, original design (input)": [
+null,
+1800000,
+6000000,
+16000000,
+32000000,
+55000000,
+null
+],
+"Fixed overhead, lean redesign (input)": [
+null,
+1000000,
+3500000,
+7500000,
+16000000,
+28000000,
+null
+],
+"Fixed overhead incl. team, tech, rent (active design)": [
+null,
+1800000,
+6000000,
+16000000,
+32000000,
+55000000,
+null
+],
+"EBITDA (\u2248 net profit before tax & interest)": [
+null,
+-29913.6000000013,
+3748992,
+18493440,
+59225600,
+127451200,
+null
+],
+"Working capital at year end": [
+null,
+85478.4,
+427392,
+1424640,
+3561600,
+7123200,
+null
+],
+"Finance cost on WC": [
+null,
+15386.112,
+76930.56,
+256435.2,
+641088,
+1282176,
+null
+],
+"Net profit before tax": [
+null,
+-45299.7120000013,
+3672061.44,
+18237004.8,
+58584512,
+126169024,
+null
+],
+"Cumulative cash need (losses + WC)": [
+null,
+130778.112000001,
+472691.712000001,
+1469939.712,
+3606899.712,
+7168499.712,
+null
+],
+"Team size (input)": [
+null,
+3,
+10,
+35,
+80,
+150,
+null
+]
+},
+"Milestones": {
+"Annual revenue target": [
+null,
+10000000,
+100000000,
+1000000000,
+10000000000
+],
+"Kg SOLD per day needed": [
+null,
+1001.60256410256,
+10016.0256410256,
+100160.256410256,
+1001602.56410256
+],
+"Kg BOUGHT per day": [
+null,
+1043.3360042735,
+10433.360042735,
+104333.60042735,
+1043336.0042735
+],
+"B2B buyers needed (at average volume)": [
+null,
+6,
+51,
+501,
+5009
+],
+"Greenhouses needed if 100% greenhouse supply": [
+null,
+70,
+696,
+6956,
+69556
+],
+"Farmers needed at 35% greenhouse / 65% FPO mix": [
+null,
+38,
+380,
+3791,
+37908
+],
+"Clusters (\u2248300 farmers each)": [
+null,
+1,
+2,
+13,
+127
+],
+"9 t truck-trips per day": [
+null,
+1,
+2,
+12,
+116
+],
+"Gross profit per year (active scenario)": [
+null,
+3164062.5,
+31640625,
+316406250,
+3164062500
+],
+"Working capital required": [
+null,
+92898.6378205128,
+928986.378205128,
+9289863.78205128,
+92898637.8205128
+],
+"Team size (estimate, input)": [
+null,
+4,
+15,
+90,
+600
+],
+"Geography (estimate)": [
+null,
+"1-2 clusters near Hyderabad",
+"Hyderabad metro, 4-6 clusters",
+"Telangana + 2 more metros",
+"6-10 states; comparable to Ninjacart today"
+],
+"Reality check: Ninjacart reported \u20b91,634 Cr operating revenue and a \u20b9256 Cr loss in FY25 (PTI, 26 Dec 2025). Scale alone does not make this profitable.": [
+null,
+null,
+null,
+null,
+null
+]
+},
+"errors": []
+},
+"d2s1": {
+"Operations": {
+"Line": [
+null,
+"100 kg/day",
+"500 kg/day",
+"1 t/day",
+"5 t/day",
+"10 t/day",
+"50 t/day",
+"100 t/day"
+],
+"Kg bought per day": [
+null,
+100,
+500,
+1000,
+5000,
+10000,
+50000,
+100000
+],
+"Kg sold per day": [
+null,
+92,
+460,
+920,
+4600,
+9200,
+46000,
+92000
+],
+"Revenue per day (= GMV, merchant model)": [
+null,
+2576,
+12880,
+25760,
+128800,
+257600,
+1288000,
+2576000
+],
+"Farmer procurement cost per day": [
+null,
+2300,
+11500,
+23000,
+115000,
+230000,
+1150000,
+2300000
+],
+"Gross profit per day": [
+null,
+276,
+1380,
+2760,
+13800,
+27600,
+138000,
+276000
+],
+"Gross margin %": [
+null,
+0.107142857142857,
+0.107142857142857,
+0.107142857142857,
+0.107142857142857,
+0.107142857142857,
+0.107142857142857,
+0.107142857142857
+],
+"memo: value of produce wasted": [
+null,
+184,
+920,
+1840,
+9200,
+18400,
+92000,
+184000
+],
+"Crates & packaging": [
+null,
+100,
+500,
+1000,
+5000,
+10000,
+50000,
+100000
+],
+"Grading & loading labour": [
+null,
+120,
+600,
+1200,
+6000,
+12000,
+60000,
+120000
+],
+"Vehicle used": [
+null,
+"shared freight",
+"shared freight",
+"shared freight",
+"4 t / 9 t mix",
+"4 t / 9 t mix",
+"4 t / 9 t mix",
+"4 t / 9 t mix"
+],
+"Own truck trips per day (0 = shared freight)": [
+null,
+0,
+0,
+0,
+1,
+2,
+6,
+12
+],
+"Transport cost per day": [
+null,
+220,
+1100,
+2200,
+12000,
+19000,
+72000,
+139000
+],
+"Transport \u20b9 per kg sold": [
+null,
+2.39130434782609,
+2.39130434782609,
+2.39130434782609,
+2.60869565217391,
+2.06521739130435,
+1.56521739130435,
+1.51086956521739
+],
+"Contribution per day": [
+null,
+-164,
+-820,
+-1640,
+-9200,
+-13400,
+-44000,
+-83000
+],
+"Contribution per kg sold": [
+null,
+-1.78260869565217,
+-1.78260869565217,
+-1.78260869565217,
+-2,
+-1.45652173913043,
+-0.956521739130435,
+-0.902173913043478
+],
+"Contribution margin %": [
+null,
+-0.0636645962732919,
+-0.0636645962732919,
+-0.0636645962732919,
+-0.0714285714285714,
+-0.0520186335403727,
+-0.0341614906832298,
+-0.0322204968944099
+],
+"Fixed overhead per month, original design (input)": [
+null,
+15000,
+45000,
+120000,
+500000,
+900000,
+3500000,
+6500000
+],
+"Fixed overhead per month, lean redesign (input)": [
+null,
+10000,
+30000,
+60000,
+250000,
+450000,
+1800000,
+3200000
+],
+"Fixed overhead per month (active design)": [
+null,
+10000,
+30000,
+60000,
+250000,
+450000,
+1800000,
+3200000
+],
+"Fixed overhead per day": [
+null,
+384.615384615385,
+1153.84615384615,
+2307.69230769231,
+9615.38461538462,
+17307.6923076923,
+69230.7692307692,
+123076.923076923
+],
+"EBITDA per day": [
+null,
+-548.615384615385,
+-1973.84615384615,
+-3947.69230769231,
+-18815.3846153846,
+-30707.6923076923,
+-113230.769230769,
+-206076.923076923
+],
+"Revenue per month": [
+null,
+66976,
+334880,
+669760,
+3348800,
+6697600,
+33488000,
+66976000
+],
+"EBITDA per month": [
+null,
+-14264,
+-51320,
+-102640,
+-489200,
+-798400,
+-2944000,
+-5358000
+],
+"Working capital tied up": [
+null,
+63480,
+317400,
+634800,
+3174000,
+6348000,
+31740000,
+63480000
+],
+"Crates capex": [
+null,
+4500,
+21000,
+42000,
+208500,
+417000,
+2083500,
+4167000
+],
+"Invested capital (WC + crates)": [
+null,
+67980,
+338400,
+676800,
+3382500,
+6765000,
+33823500,
+67647000
+],
+"Finance cost per month": [
+null,
+952.2,
+4761,
+9522,
+47610,
+95220,
+476100,
+952200
+],
+"Net cash profit per month (EBITDA \u2212 finance)": [
+null,
+-15216.2,
+-56081,
+-112162,
+-536810,
+-893620,
+-3420100,
+-6310200
+],
+"Monthly cash burn (if negative)": [
+null,
+-15216.2,
+-56081,
+-112162,
+-536810,
+-893620,
+-3420100,
+-6310200
+],
+"Return on invested capital (annual)": [
+null,
+-2.68600176522507,
+-1.98868794326241,
+-1.98868794326241,
+-1.90442572062084,
+-1.58513525498891,
+-1.2133930551244,
+-1.11937558206572
+],
+"Break-even kg/day with this vehicle & overhead": [
+null,
+1079.67032967033,
+4024.72527472526,
+8049.45054945053,
+38598.901098901,
+64835.1648351647,
+252197.802197802,
+467994.505494504
+]
+},
+"UnitEconomics": {
+"Sell price per kg sold": [
+null,
+28,
+null
+],
+"Revenue per kg BOUGHT (after wastage)": [
+null,
+25.76,
+null
+],
+"Less: farmer price": [
+null,
+-23,
+null
+],
+"Less: crates & packaging": [
+null,
+-1,
+null
+],
+"Less: grading & loading": [
+null,
+-1.2,
+null
+],
+"Less: transport per kg bought (1 t/day, active design)": [
+null,
+-2.2,
+null
+],
+"Contribution per kg bought (1 t/day)": [
+null,
+-1.64,
+null
+],
+"Contribution per kg bought (10 t/day)": [
+null,
+-1.34,
+null
+],
+"Buyer economics": [
+null,
+null,
+null
+],
+"Average buyer volume (kg/day)": [
+null,
+120,
+null
+],
+"Monthly contribution per buyer at 5 t/day scale": [
+null,
+-6240,
+null
+],
+"Buyer lifetime (months)": [
+null,
+8,
+null
+],
+"Lifetime value (contribution)": [
+null,
+-49920,
+null
+],
+"Cost to acquire one buyer (CAC)": [
+null,
+8000,
+null
+],
+"LTV / CAC": [
+null,
+-6.24,
+null
+],
+"CAC payback (months)": [
+null,
+"never",
+null
+],
+"Payment collection period (days)": [
+null,
+30,
+null
+],
+"Cash cycle (buyer days \u2212 farmer days)": [
+null,
+23,
+null
+]
+},
+"Sensitivity": {
+"Shock": [
+"Sell price \u00d7",
+"Buy price \u00d7",
+"Wastage +pp",
+"Fuel +%",
+"Buyer days +",
+"Volume \u00d7",
+"1 t/day: net \u20b9/month",
+"10 t/day: net \u20b9/month"
+],
+"Base (active scenario)": [
+1,
+1,
+0,
+0,
+0,
+1,
+-112162,
+-893620
+],
+"Sell price \u221210%": [
+0.9,
+1,
+0,
+0,
+0,
+1,
+-177978.8,
+-1551788
+],
+"Sell price +10%": [
+1.1,
+1,
+0,
+0,
+0,
+1,
+-46345.1999999999,
+-235452
+],
+"Procurement cost +10%": [
+1,
+1.1,
+0,
+0,
+0,
+1,
+-171755,
+-1489550
+],
+"Spoilage +5 points": [
+1,
+1,
+0.05,
+0,
+0,
+1,
+-147932,
+-1251320
+],
+"Fuel +20%": [
+1,
+1,
+0,
+0.2,
+0,
+1,
+-116738,
+-933140
+],
+"Buyer pays 15 days later": [
+1,
+1,
+0,
+0,
+15,
+1,
+-117958,
+-951580
+],
+"Demand \u221230% (same trucks)": [
+1,
+1,
+0,
+0,
+0,
+0.7,
+-96513.4,
+-908734
+],
+"Bad week: price \u221210%, spoilage +5pp": [
+0.9,
+1,
+0.05,
+0,
+0,
+1,
+-210171.8,
+-1873718
+]
+},
+"Capital": {
+"Starting capital": [
+"Operating model",
+"Setup cost (scales, crates seed, pack point)",
+"Planned overhead / month",
+"Months of overhead held back",
+"Cash left for working capital",
+"Max kg/day the cash supports",
+"Realistic kg/day target",
+"What you can prove"
+],
+"50000": [
+"Brokered only: buyer pays farmer directly; we take commission. No inventory.",
+10000,
+10000,
+2,
+20000,
+"no WC needed",
+300,
+"One buyer, 10 paid deliveries, real wastage and handover-time data."
+],
+"100000": [
+"Brokered + a few merchant runs with prepaid or 7-day buyers.",
+20000,
+15000,
+3,
+35000,
+51.7394303735094,
+300,
+"Two buyers paying; first \u20b91 lakh revenue; per-kg cost sheet."
+],
+"500000": [
+"Merchant model, one cluster, hired 1 t pickup, 7-15 day buyer terms.",
+60000,
+45000,
+3,
+305000,
+450.872178969153,
+800,
+"Break-even on one truck route; fill rate \u2265 95%."
+],
+"1000000": [
+"Merchant model, one cluster + FPO top-up, 2 staff.",
+100000,
+120000,
+3,
+540000,
+798.265497191288,
+1200,
+"Positive contribution at ~1 t/day with 5-8 buyers."
+],
+"2500000": [
+"Two clusters, 4 t truck, field coordinator, simple software.",
+250000,
+250000,
+4,
+1250000,
+1847.83679905391,
+3000,
+"Repeatable cluster playbook; second cluster cheaper than first."
+],
+"10000000": [
+"Four clusters, 10 t/day, ops team, forecasting MVP, WC line.",
+800000,
+900000,
+6,
+3800000,
+5617.42386912388,
+10000,
+"Regional supplier with 40-70 buyers; data moat starts."
+],
+"Commission revenue at \u20b950k tier (brokered, 300 kg/day, per month):": [
+null,
+null,
+null,
+null,
+10920,
+null,
+null,
+null
+]
+},
+"FiveYear": {
+"Base-case kg bought per day (avg over year, input)": [
+null,
+600,
+3000,
+10000,
+25000,
+50000,
+null
+],
+"Kg bought per day (scenario)": [
+null,
+300,
+1500,
+5000,
+12500,
+25000,
+null
+],
+"Kg sold per year": [
+null,
+86112,
+430560,
+1435200,
+3588000,
+7176000,
+null
+],
+"GMV = merchant revenue": [
+null,
+2411136,
+12055680,
+40185600,
+100464000,
+200928000,
+null
+],
+"Farmers supplying (35% greenhouse, 65% FPO by kg)": [
+null,
+17,
+85,
+283,
+708,
+1417,
+null
+],
+"Service-fee revenue (Kheyti/sponsor-funded)": [
+null,
+0,
+0,
+0,
+0,
+0,
+null
+],
+"Total revenue": [
+null,
+2411136,
+12055680,
+40185600,
+100464000,
+200928000,
+null
+],
+"Farmer procurement cost": [
+null,
+2152800,
+10764000,
+35880000,
+89700000,
+179400000,
+null
+],
+"Gross profit": [
+null,
+258336,
+1291680,
+4305600,
+10764000,
+21528000,
+null
+],
+"Gross margin %": [
+null,
+0.107142857142857,
+0.107142857142857,
+0.107142857142857,
+0.107142857142857,
+0.107142857142857,
+null
+],
+"Transport \u20b9/kg sold (from Operations tier)": [
+null,
+2.39130434782609,
+2.60869565217391,
+2.06521739130435,
+1.56521739130435,
+1.56521739130435,
+null
+],
+"Packaging + grading + transport": [
+null,
+411840,
+2152800,
+6396000,
+14196000,
+28392000,
+null
+],
+"Contribution": [
+null,
+-153504,
+-861120,
+-2090400,
+-3432000,
+-6864000,
+null
+],
+"Contribution margin %": [
+null,
+-0.0636645962732919,
+-0.0714285714285714,
+-0.0520186335403727,
+-0.0341614906832298,
+-0.0341614906832298,
+null
+],
+"Fixed overhead, original design (input)": [
+null,
+1800000,
+6000000,
+16000000,
+32000000,
+55000000,
+null
+],
+"Fixed overhead, lean redesign (input)": [
+null,
+1000000,
+3500000,
+7500000,
+16000000,
+28000000,
+null
+],
+"Fixed overhead incl. team, tech, rent (active design)": [
+null,
+1000000,
+3500000,
+7500000,
+16000000,
+28000000,
+null
+],
+"EBITDA (\u2248 net profit before tax & interest)": [
+null,
+-1153504,
+-4361120,
+-9590400,
+-19432000,
+-34864000,
+null
+],
+"Working capital at year end": [
+null,
+190440,
+952200,
+3174000,
+7935000,
+15870000,
+null
+],
+"Finance cost on WC": [
+null,
+34279.2,
+171396,
+571320,
+1428300,
+2856600,
+null
+],
+"Net profit before tax": [
+null,
+-1187783.2,
+-4532516,
+-10161720,
+-20860300,
+-37720600,
+null
+],
+"Cumulative cash need (losses + WC)": [
+null,
+1378223.2,
+6672499.2,
+19056019.2,
+44677319.2,
+90332919.2,
+null
+],
+"Team size (input)": [
+null,
+3,
+10,
+35,
+80,
+150,
+null
+]
+},
+"Milestones": {
+"Annual revenue target": [
+null,
+10000000,
+100000000,
+1000000000,
+10000000000
+],
+"Kg SOLD per day needed": [
+null,
+1144.68864468864,
+11446.8864468864,
+114468.864468864,
+1144688.64468864
+],
+"Kg BOUGHT per day": [
+null,
+1244.22678770505,
+12442.2678770505,
+124422.678770505,
+1244226.78770505
+],
+"B2B buyers needed (at average volume)": [
+null,
+10,
+96,
+954,
+9540
+],
+"Greenhouses needed if 100% greenhouse supply": [
+null,
+125,
+1245,
+12443,
+124423
+],
+"Farmers needed at 35% greenhouse / 65% FPO mix": [
+null,
+71,
+706,
+7051,
+70507
+],
+"Clusters (\u2248300 farmers each)": [
+null,
+1,
+3,
+24,
+236
+],
+"9 t truck-trips per day": [
+null,
+1,
+2,
+14,
+139
+],
+"Gross profit per year (active scenario)": [
+null,
+1071428.57142857,
+10714285.7142857,
+107142857.142857,
+1071428571.42857
+],
+"Working capital required": [
+null,
+789835.164835165,
+7898351.64835165,
+78983516.4835165,
+789835164.835165
+],
+"Team size (estimate, input)": [
+null,
+4,
+15,
+90,
+600
+],
+"Geography (estimate)": [
+null,
+"1-2 clusters near Hyderabad",
+"Hyderabad metro, 4-6 clusters",
+"Telangana + 2 more metros",
+"6-10 states; comparable to Ninjacart today"
+],
+"Reality check: Ninjacart reported \u20b91,634 Cr operating revenue and a \u20b9256 Cr loss in FY25 (PTI, 26 Dec 2025). Scale alone does not make this profitable.": [
+null,
+null,
+null,
+null,
+null
+]
+},
+"errors": []
+},
+"d2s2": {
+"Operations": {
+"Line": [
+null,
+"100 kg/day",
+"500 kg/day",
+"1 t/day",
+"5 t/day",
+"10 t/day",
+"50 t/day",
+"100 t/day"
+],
+"Kg bought per day": [
+null,
+100,
+500,
+1000,
+5000,
+10000,
+50000,
+100000
+],
+"Kg sold per day": [
+null,
+94,
+470,
+940,
+4700,
+9400,
+47000,
+94000
+],
+"Revenue per day (= GMV, merchant model)": [
+null,
+2820,
+14100,
+28200,
+141000,
+282000,
+1410000,
+2820000
+],
+"Farmer procurement cost per day": [
+null,
+2200,
+11000,
+22000,
+110000,
+220000,
+1100000,
+2200000
+],
+"Gross profit per day": [
+null,
+620,
+3100,
+6200,
+31000,
+62000,
+310000,
+620000
+],
+"Gross margin %": [
+null,
+0.219858156028369,
+0.219858156028369,
+0.219858156028369,
+0.219858156028369,
+0.219858156028369,
+0.219858156028369,
+0.219858156028369
+],
+"memo: value of produce wasted": [
+null,
+132,
+660,
+1320,
+6600,
+13200,
+66000,
+132000
+],
+"Crates & packaging": [
+null,
+80,
+400,
+800,
+4000,
+8000,
+40000,
+80000
+],
+"Grading & loading labour": [
+null,
+90,
+450,
+900,
+4500,
+9000,
+45000,
+90000
+],
+"Vehicle used": [
+null,
+"shared freight",
+"shared freight",
+"shared freight",
+"4 t / 9 t mix",
+"4 t / 9 t mix",
+"4 t / 9 t mix",
+"4 t / 9 t mix"
+],
+"Own truck trips per day (0 = shared freight)": [
+null,
+0,
+0,
+0,
+1,
+2,
+6,
+12
+],
+"Transport cost per day": [
+null,
+180,
+900,
+1800,
+11000,
+17500,
+66000,
+127500
+],
+"Transport \u20b9 per kg sold": [
+null,
+1.91489361702128,
+1.91489361702128,
+1.91489361702128,
+2.34042553191489,
+1.86170212765957,
+1.40425531914894,
+1.3563829787234
+],
+"Contribution per day": [
+null,
+270,
+1350,
+2700,
+11500,
+27500,
+159000,
+322500
+],
+"Contribution per kg sold": [
+null,
+2.87234042553192,
+2.87234042553192,
+2.87234042553192,
+2.4468085106383,
+2.92553191489362,
+3.38297872340426,
+3.43085106382979
+],
+"Contribution margin %": [
+null,
+0.0957446808510638,
+0.0957446808510638,
+0.0957446808510638,
+0.0815602836879433,
+0.0975177304964539,
+0.112765957446809,
+0.11436170212766
+],
+"Fixed overhead per month, original design (input)": [
+null,
+15000,
+45000,
+120000,
+500000,
+900000,
+3500000,
+6500000
+],
+"Fixed overhead per month, lean redesign (input)": [
+null,
+10000,
+30000,
+60000,
+250000,
+450000,
+1800000,
+3200000
+],
+"Fixed overhead per month (active design)": [
+null,
+10000,
+30000,
+60000,
+250000,
+450000,
+1800000,
+3200000
+],
+"Fixed overhead per day": [
+null,
+384.615384615385,
+1153.84615384615,
+2307.69230769231,
+9615.38461538462,
+17307.6923076923,
+69230.7692307692,
+123076.923076923
+],
+"EBITDA per day": [
+null,
+-114.615384615385,
+196.153846153846,
+392.307692307692,
+1884.61538461538,
+10192.3076923077,
+89769.2307692308,
+199423.076923077
+],
+"Revenue per month": [
+null,
+73320,
+366600,
+733200,
+3666000,
+7332000,
+36660000,
+73320000
+],
+"EBITDA per month": [
+null,
+-2980,
+5100,
+10200,
+49000,
+265000,
+2334000,
+5185000
+],
+"Working capital tied up": [
+null,
+29100,
+145500,
+291000,
+1455000,
+2910000,
+14550000,
+29100000
+],
+"Crates capex": [
+null,
+4500,
+21000,
+42000,
+208500,
+417000,
+2083500,
+4167000
+],
+"Invested capital (WC + crates)": [
+null,
+33600,
+166500,
+333000,
+1663500,
+3327000,
+16633500,
+33267000
+],
+"Finance cost per month": [
+null,
+436.5,
+2182.5,
+4365,
+21825,
+43650,
+218250,
+436500
+],
+"Net cash profit per month (EBITDA \u2212 finance)": [
+null,
+-3416.5,
+2917.5,
+5835,
+27175,
+221350,
+2115750,
+4748500
+],
+"Monthly cash burn (if negative)": [
+null,
+-3416.5,
+0,
+0,
+0,
+0,
+0,
+0
+],
+"Return on invested capital (annual)": [
+null,
+-1.22017857142857,
+0.21027027027027,
+0.21027027027027,
+0.196032461677187,
+0.798376916140667,
+1.5263774912075,
+1.71286860853098
+],
+"Break-even kg/day with this vehicle & overhead": [
+null,
+125.470085470086,
+456.410256410256,
+912.820512820513,
+4581.19658119658,
+7735.04273504274,
+30051.2820512821,
+55683.7606837607
+]
+},
+"UnitEconomics": {
+"Sell price per kg sold": [
+null,
+30,
+null
+],
+"Revenue per kg BOUGHT (after wastage)": [
+null,
+28.2,
+null
+],
+"Less: farmer price": [
+null,
+-22,
+null
+],
+"Less: crates & packaging": [
+null,
+-0.8,
+null
+],
+"Less: grading & loading": [
+null,
+-0.9,
+null
+],
+"Less: transport per kg bought (1 t/day, active design)": [
+null,
+-1.8,
+null
+],
+"Contribution per kg bought (1 t/day)": [
+null,
+2.7,
+null
+],
+"Contribution per kg bought (10 t/day)": [
+null,
+2.75,
+null
+],
+"Buyer economics": [
+null,
+null,
+null
+],
+"Average buyer volume (kg/day)": [
+null,
+150,
+null
+],
+"Monthly contribution per buyer at 5 t/day scale": [
+null,
+9542.55319148936,
+null
+],
+"Buyer lifetime (months)": [
+null,
+14,
+null
+],
+"Lifetime value (contribution)": [
+null,
+133595.744680851,
+null
+],
+"Cost to acquire one buyer (CAC)": [
+null,
+5000,
+null
+],
+"LTV / CAC": [
+null,
+26.7191489361702,
+null
+],
+"CAC payback (months)": [
+null,
+0.52396878483835,
+null
+],
+"Payment collection period (days)": [
+null,
+15,
+null
+],
+"Cash cycle (buyer days \u2212 farmer days)": [
+null,
+8,
+null
+]
+},
+"Sensitivity": {
+"Shock": [
+"Sell price \u00d7",
+"Buy price \u00d7",
+"Wastage +pp",
+"Fuel +%",
+"Buyer days +",
+"Volume \u00d7",
+"1 t/day: net \u20b9/month",
+"10 t/day: net \u20b9/month"
+],
+"Base (active scenario)": [
+1,
+1,
+0,
+0,
+0,
+1,
+5835,
+221350
+],
+"Sell price \u221210%": [
+0.9,
+1,
+0,
+0,
+0,
+1,
+-66850.5,
+-505505
+],
+"Sell price +10%": [
+1.1,
+1,
+0,
+0,
+0,
+1,
+78520.5000000001,
+948205
+],
+"Procurement cost +10%": [
+1,
+1.1,
+0,
+0,
+0,
+1,
+-51167.0000000001,
+-348670.000000001
+],
+"Spoilage +5 points": [
+1,
+1,
+0.05,
+0,
+0,
+1,
+-32827.5,
+-165275
+],
+"Fuel +20%": [
+1,
+1,
+0,
+0.2,
+0,
+1,
+2091,
+184950
+],
+"Buyer pays 15 days later": [
+1,
+1,
+0,
+0,
+15,
+1,
+-509.999999999998,
+157900
+],
+"Demand \u221230% (same trucks)": [
+1,
+1,
+0,
+0,
+0,
+0.7,
+-13915.5,
+-116555
+],
+"Bad week: price \u221210%, spoilage +5pp": [
+0.9,
+1,
+0.05,
+0,
+0,
+1,
+-101646.75,
+-853467.5
+]
+},
+"Capital": {
+"Starting capital": [
+"Operating model",
+"Setup cost (scales, crates seed, pack point)",
+"Planned overhead / month",
+"Months of overhead held back",
+"Cash left for working capital",
+"Max kg/day the cash supports",
+"Realistic kg/day target",
+"What you can prove"
+],
+"50000": [
+"Brokered only: buyer pays farmer directly; we take commission. No inventory.",
+10000,
+10000,
+2,
+20000,
+"no WC needed",
+300,
+"One buyer, 10 paid deliveries, real wastage and handover-time data."
+],
+"100000": [
+"Brokered + a few merchant runs with prepaid or 7-day buyers.",
+20000,
+15000,
+3,
+35000,
+105.210420841683,
+300,
+"Two buyers paying; first \u20b91 lakh revenue; per-kg cost sheet."
+],
+"500000": [
+"Merchant model, one cluster, hired 1 t pickup, 7-15 day buyer terms.",
+60000,
+45000,
+3,
+305000,
+916.833667334669,
+800,
+"Break-even on one truck route; fill rate \u2265 95%."
+],
+"1000000": [
+"Merchant model, one cluster + FPO top-up, 2 staff.",
+100000,
+120000,
+3,
+540000,
+1623.24649298597,
+1200,
+"Positive contribution at ~1 t/day with 5-8 buyers."
+],
+"2500000": [
+"Two clusters, 4 t truck, field coordinator, simple software.",
+250000,
+250000,
+4,
+1250000,
+3757.51503006012,
+3000,
+"Repeatable cluster playbook; second cluster cheaper than first."
+],
+"10000000": [
+"Four clusters, 10 t/day, ops team, forecasting MVP, WC line.",
+800000,
+900000,
+6,
+3800000,
+11422.8456913828,
+10000,
+"Regional supplier with 40-70 buyers; data moat starts."
+],
+"Commission revenue at \u20b950k tier (brokered, 300 kg/day, per month):": [
+null,
+null,
+null,
+null,
+14040,
+null,
+null,
+null
+]
+},
+"FiveYear": {
+"Base-case kg bought per day (avg over year, input)": [
+null,
+600,
+3000,
+10000,
+25000,
+50000,
+null
+],
+"Kg bought per day (scenario)": [
+null,
+600,
+3000,
+10000,
+25000,
+50000,
+null
+],
+"Kg sold per year": [
+null,
+175968,
+879840,
+2932800,
+7332000,
+14664000,
+null
+],
+"GMV = merchant revenue": [
+null,
+5279040,
+26395200,
+87984000,
+219960000,
+439920000,
+null
+],
+"Farmers supplying (35% greenhouse, 65% FPO by kg)": [
+null,
+27,
+136,
+454,
+1135,
+2271,
+null
+],
+"Service-fee revenue (Kheyti/sponsor-funded)": [
+null,
+10500,
+52500,
+175000,
+437500,
+875000,
+null
+],
+"Total revenue": [
+null,
+5289540,
+26447700,
+88159000,
+220397500,
+440795000,
+null
+],
+"Farmer procurement cost": [
+null,
+4118400,
+20592000,
+68640000,
+171600000,
+343200000,
+null
+],
+"Gross profit": [
+null,
+1171140,
+5855700,
+19519000,
+48797500,
+97595000,
+null
+],
+"Gross margin %": [
+null,
+0.221406776392654,
+0.221406776392654,
+0.221406776392654,
+0.221406776392654,
+0.221406776392654,
+null
+],
+"Transport \u20b9/kg sold (from Operations tier)": [
+null,
+1.91489361702128,
+2.34042553191489,
+1.86170212765957,
+1.40425531914894,
+1.40425531914894,
+null
+],
+"Packaging + grading + transport": [
+null,
+655200,
+3650400,
+10764000,
+23556000,
+47112000,
+null
+],
+"Contribution": [
+null,
+515940,
+2205300,
+8755000,
+25241500,
+50483000,
+null
+],
+"Contribution margin %": [
+null,
+0.0975396726369401,
+0.0833834322077156,
+0.0993092026905931,
+0.114527161152009,
+0.114527161152009,
+null
+],
+"Fixed overhead, original design (input)": [
+null,
+1800000,
+6000000,
+16000000,
+32000000,
+55000000,
+null
+],
+"Fixed overhead, lean redesign (input)": [
+null,
+1000000,
+3500000,
+7500000,
+16000000,
+28000000,
+null
+],
+"Fixed overhead incl. team, tech, rent (active design)": [
+null,
+1000000,
+3500000,
+7500000,
+16000000,
+28000000,
+null
+],
+"EBITDA (\u2248 net profit before tax & interest)": [
+null,
+-484060,
+-1294700,
+1255000,
+9241500,
+22483000,
+null
+],
+"Working capital at year end": [
+null,
+174600,
+873000,
+2910000,
+7275000,
+14550000,
+null
+],
+"Finance cost on WC": [
+null,
+31428,
+157140,
+523800,
+1309500,
+2619000,
+null
+],
+"Net profit before tax": [
+null,
+-515488,
+-1451840,
+731200,
+7932000,
+19864000,
+null
+],
+"Cumulative cash need (losses + WC)": [
+null,
+690088,
+2840328,
+4877328,
+9242328,
+16517328,
+null
+],
+"Team size (input)": [
+null,
+3,
+10,
+35,
+80,
+150,
+null
+]
+},
+"Milestones": {
+"Annual revenue target": [
+null,
+10000000,
+100000000,
+1000000000,
+10000000000
+],
+"Kg SOLD per day needed": [
+null,
+1068.37606837607,
+10683.7606837607,
+106837.606837607,
+1068376.06837607
+],
+"Kg BOUGHT per day": [
+null,
+1136.57028550646,
+11365.7028550646,
+113657.028550646,
+1136570.28550646
+],
+"B2B buyers needed (at average volume)": [
+null,
+8,
+72,
+713,
+7123
+],
+"Greenhouses needed if 100% greenhouse supply": [
+null,
+95,
+948,
+9472,
+94715
+],
+"Farmers needed at 35% greenhouse / 65% FPO mix": [
+null,
+52,
+517,
+5162,
+51620
+],
+"Clusters (\u2248300 farmers each)": [
+null,
+1,
+2,
+18,
+173
+],
+"9 t truck-trips per day": [
+null,
+1,
+2,
+13,
+127
+],
+"Gross profit per year (active scenario)": [
+null,
+2198581.56028369,
+21985815.6028369,
+219858156.028369,
+2198581560.28369
+],
+"Working capital required": [
+null,
+330741.953082379,
+3307419.53082379,
+33074195.3082379,
+330741953.082379
+],
+"Team size (estimate, input)": [
+null,
+4,
+15,
+90,
+600
+],
+"Geography (estimate)": [
+null,
+"1-2 clusters near Hyderabad",
+"Hyderabad metro, 4-6 clusters",
+"Telangana + 2 more metros",
+"6-10 states; comparable to Ninjacart today"
+],
+"Reality check: Ninjacart reported \u20b91,634 Cr operating revenue and a \u20b9256 Cr loss in FY25 (PTI, 26 Dec 2025). Scale alone does not make this profitable.": [
+null,
+null,
+null,
+null,
+null
+]
+},
+"errors": []
+},
+"d2s3": {
+"Operations": {
+"Line": [
+null,
+"100 kg/day",
+"500 kg/day",
+"1 t/day",
+"5 t/day",
+"10 t/day",
+"50 t/day",
+"100 t/day"
+],
+"Kg bought per day": [
+null,
+100,
+500,
+1000,
+5000,
+10000,
+50000,
+100000
+],
+"Kg sold per day": [
+null,
+96,
+480,
+960,
+4800,
+9600,
+48000,
+96000
+],
+"Revenue per day (= GMV, merchant model)": [
+null,
+3072,
+15360,
+30720,
+153600,
+307200,
+1536000,
+3072000
+],
+"Farmer procurement cost per day": [
+null,
+2100,
+10500,
+21000,
+105000,
+210000,
+1050000,
+2100000
+],
+"Gross profit per day": [
+null,
+972,
+4860,
+9720,
+48600,
+97200,
+486000,
+972000
+],
+"Gross margin %": [
+null,
+0.31640625,
+0.31640625,
+0.31640625,
+0.31640625,
+0.31640625,
+0.31640625,
+0.31640625
+],
+"memo: value of produce wasted": [
+null,
+84,
+420,
+840,
+4200,
+8400,
+42000,
+84000
+],
+"Crates & packaging": [
+null,
+60,
+300,
+600,
+3000,
+6000,
+30000,
+60000
+],
+"Grading & loading labour": [
+null,
+70,
+350,
+700,
+3500,
+7000,
+35000,
+70000
+],
+"Vehicle used": [
+null,
+"shared freight",
+"shared freight",
+"shared freight",
+"4 t / 9 t mix",
+"4 t / 9 t mix",
+"4 t / 9 t mix",
+"4 t / 9 t mix"
+],
+"Own truck trips per day (0 = shared freight)": [
+null,
+0,
+0,
+0,
+1,
+2,
+6,
+12
+],
+"Transport cost per day": [
+null,
+150,
+750,
+1500,
+10000,
+16000,
+60000,
+116000
+],
+"Transport \u20b9 per kg sold": [
+null,
+1.5625,
+1.5625,
+1.5625,
+2.08333333333333,
+1.66666666666667,
+1.25,
+1.20833333333333
+],
+"Contribution per day": [
+null,
+692,
+3460,
+6920,
+32100,
+68200,
+361000,
+726000
+],
+"Contribution per kg sold": [
+null,
+7.20833333333333,
+7.20833333333333,
+7.20833333333333,
+6.6875,
+7.10416666666667,
+7.52083333333333,
+7.5625
+],
+"Contribution margin %": [
+null,
+0.225260416666667,
+0.225260416666667,
+0.225260416666667,
+0.208984375,
+0.222005208333333,
+0.235026041666667,
+0.236328125
+],
+"Fixed overhead per month, original design (input)": [
+null,
+15000,
+45000,
+120000,
+500000,
+900000,
+3500000,
+6500000
+],
+"Fixed overhead per month, lean redesign (input)": [
+null,
+10000,
+30000,
+60000,
+250000,
+450000,
+1800000,
+3200000
+],
+"Fixed overhead per month (active design)": [
+null,
+10000,
+30000,
+60000,
+250000,
+450000,
+1800000,
+3200000
+],
+"Fixed overhead per day": [
+null,
+384.615384615385,
+1153.84615384615,
+2307.69230769231,
+9615.38461538462,
+17307.6923076923,
+69230.7692307692,
+123076.923076923
+],
+"EBITDA per day": [
+null,
+307.384615384615,
+2306.15384615385,
+4612.30769230769,
+22484.6153846154,
+50892.3076923077,
+291769.230769231,
+602923.076923077
+],
+"Revenue per month": [
+null,
+79872,
+399360,
+798720,
+3993600,
+7987200,
+39936000,
+79872000
+],
+"EBITDA per month": [
+null,
+7992,
+59960,
+119920,
+584600,
+1323200,
+7586000,
+15676000
+],
+"Working capital tied up": [
+null,
+8904,
+44520,
+89040,
+445200,
+890400,
+4452000,
+8904000
+],
+"Crates capex": [
+null,
+4500,
+21000,
+42000,
+208500,
+417000,
+2083500,
+4167000
+],
+"Invested capital (WC + crates)": [
+null,
+13404,
+65520,
+131040,
+653700,
+1307400,
+6535500,
+13071000
+],
+"Finance cost per month": [
+null,
+133.56,
+667.8,
+1335.6,
+6678,
+13356,
+66780,
+133560
+],
+"Net cash profit per month (EBITDA \u2212 finance)": [
+null,
+7858.44,
+59292.2,
+118584.4,
+577922,
+1309844,
+7519220,
+15542440
+],
+"Monthly cash burn (if negative)": [
+null,
+0,
+0,
+0,
+0,
+0,
+0,
+0
+],
+"Return on invested capital (annual)": [
+null,
+7.03530886302596,
+10.8593772893773,
+10.8593772893773,
+10.6089398806792,
+12.0224323083983,
+13.8062336470048,
+14.2689373422079
+],
+"Break-even kg/day with this vehicle & overhead": [
+null,
+63.4935136122785,
+226.109994518546,
+452.219989037091,
+2329.61812534259,
+3955.78293440526,
+15348.0723551982,
+28393.9338571168
+]
+},
+"UnitEconomics": {
+"Sell price per kg sold": [
+null,
+32,
+null
+],
+"Revenue per kg BOUGHT (after wastage)": [
+null,
+30.72,
+null
+],
+"Less: farmer price": [
+null,
+-21,
+null
+],
+"Less: crates & packaging": [
+null,
+-0.6,
+null
+],
+"Less: grading & loading": [
+null,
+-0.7,
+null
+],
+"Less: transport per kg bought (1 t/day, active design)": [
+null,
+-1.5,
+null
+],
+"Contribution per kg bought (1 t/day)": [
+null,
+6.92,
+null
+],
+"Contribution per kg bought (10 t/day)": [
+null,
+6.82,
+null
+],
+"Buyer economics": [
+null,
+null,
+null
+],
+"Average buyer volume (kg/day)": [
+null,
+200,
+null
+],
+"Monthly contribution per buyer at 5 t/day scale": [
+null,
+34775,
+null
+],
+"Buyer lifetime (months)": [
+null,
+24,
+null
+],
+"Lifetime value (contribution)": [
+null,
+834600,
+null
+],
+"Cost to acquire one buyer (CAC)": [
+null,
+3000,
+null
+],
+"LTV / CAC": [
+null,
+278.2,
+null
+],
+"CAC payback (months)": [
+null,
+0.0862688713156003,
+null
+],
+"Payment collection period (days)": [
+null,
+7,
+null
+],
+"Cash cycle (buyer days \u2212 farmer days)": [
+null,
+0,
+null
+]
+},
+"Sensitivity": {
+"Shock": [
+"Sell price \u00d7",
+"Buy price \u00d7",
+"Wastage +pp",
+"Fuel +%",
+"Buyer days +",
+"Volume \u00d7",
+"1 t/day: net \u20b9/month",
+"10 t/day: net \u20b9/month"
+],
+"Base (active scenario)": [
+1,
+1,
+0,
+0,
+0,
+1,
+118584.4,
+1309844
+],
+"Sell price \u221210%": [
+0.9,
+1,
+0,
+0,
+0,
+1,
+39034.96,
+514349.6
+],
+"Sell price +10%": [
+1.1,
+1,
+0,
+0,
+0,
+1,
+198133.84,
+2105338.4
+],
+"Procurement cost +10%": [
+1,
+1.1,
+0,
+0,
+0,
+1,
+64173.3999999999,
+765733.999999999
+],
+"Spoilage +5 points": [
+1,
+1,
+0.05,
+0,
+0,
+1,
+77152.4,
+895524
+],
+"Fuel +20%": [
+1,
+1,
+0,
+0.2,
+0,
+1,
+115464.4,
+1276564
+],
+"Buyer pays 15 days later": [
+1,
+1,
+0,
+0,
+15,
+1,
+111672.4,
+1240724
+],
+"Demand \u221230% (same trucks)": [
+1,
+1,
+0,
+0,
+0,
+0.7,
+65009.08,
+657090.8
+],
+"Bad week: price \u221210%, spoilage +5pp": [
+0.9,
+1,
+0.05,
+0,
+0,
+1,
+1746.16,
+141461.6
+]
+},
+"Capital": {
+"Starting capital": [
+"Operating model",
+"Setup cost (scales, crates seed, pack point)",
+"Planned overhead / month",
+"Months of overhead held back",
+"Cash left for working capital",
+"Max kg/day the cash supports",
+"Realistic kg/day target",
+"What you can prove"
+],
+"50000": [
+"Brokered only: buyer pays farmer directly; we take commission. No inventory.",
+10000,
+10000,
+2,
+20000,
+"no WC needed",
+300,
+"One buyer, 10 paid deliveries, real wastage and handover-time data."
+],
+"100000": [
+"Brokered + a few merchant runs with prepaid or 7-day buyers.",
+20000,
+15000,
+3,
+35000,
+267.775170866061,
+300,
+"Two buyers paying; first \u20b91 lakh revenue; per-kg cost sheet."
+],
+"500000": [
+"Merchant model, one cluster, hired 1 t pickup, 7-15 day buyer terms.",
+60000,
+45000,
+3,
+305000,
+2333.46934611854,
+800,
+"Break-even on one truck route; fill rate \u2265 95%."
+],
+"1000000": [
+"Merchant model, one cluster + FPO top-up, 2 staff.",
+100000,
+120000,
+3,
+540000,
+4131.38835050495,
+1200,
+"Positive contribution at ~1 t/day with 5-8 buyers."
+],
+"2500000": [
+"Two clusters, 4 t truck, field coordinator, simple software.",
+250000,
+250000,
+4,
+1250000,
+9563.39895950219,
+3000,
+"Repeatable cluster playbook; second cluster cheaper than first."
+],
+"10000000": [
+"Four clusters, 10 t/day, ops team, forecasting MVP, WC line.",
+800000,
+900000,
+6,
+3800000,
+29072.7328368867,
+10000,
+"Regional supplier with 40-70 buyers; data moat starts."
+],
+"Commission revenue at \u20b950k tier (brokered, 300 kg/day, per month):": [
+null,
+null,
+null,
+null,
+19968,
+null,
+null,
+null
+]
+},
+"FiveYear": {
+"Base-case kg bought per day (avg over year, input)": [
+null,
+600,
+3000,
+10000,
+25000,
+50000,
+null
+],
+"Kg bought per day (scenario)": [
+null,
+960,
+4800,
+16000,
+40000,
+80000,
+null
+],
+"Kg sold per year": [
+null,
+287539.2,
+1437696,
+4792320,
+11980800,
+23961600,
+null
+],
+"GMV = merchant revenue": [
+null,
+9201254.4,
+46006272,
+153354240,
+383385600,
+766771200,
+null
+],
+"Farmers supplying (35% greenhouse, 65% FPO by kg)": [
+null,
+35,
+174,
+581,
+1453,
+2907,
+null
+],
+"Service-fee revenue (Kheyti/sponsor-funded)": [
+null,
+26880,
+134400,
+448000,
+1120000,
+2240000,
+null
+],
+"Total revenue": [
+null,
+9228134.4,
+46140672,
+153802240,
+384505600,
+769011200,
+null
+],
+"Farmer procurement cost": [
+null,
+6289920,
+31449600,
+104832000,
+262080000,
+524160000,
+null
+],
+"Gross profit": [
+null,
+2938214.4,
+14691072,
+48970240,
+122425600,
+244851200,
+null
+],
+"Gross margin %": [
+null,
+0.318397443366234,
+0.318397443366234,
+0.318397443366234,
+0.318397443366234,
+0.318397443366234,
+null
+],
+"Transport \u20b9/kg sold (from Operations tier)": [
+null,
+1.5625,
+2.08333333333333,
+1.66666666666667,
+1.25,
+1.25,
+null
+],
+"Packaging + grading + transport": [
+null,
+838656,
+4942080,
+14476800,
+31200000,
+62400000,
+null
+],
+"Contribution": [
+null,
+2099558.4,
+9748992,
+34493440,
+91225600,
+182451200,
+null
+],
+"Contribution margin %": [
+null,
+0.227517102481732,
+0.211288470180928,
+0.224271376021572,
+0.237254281862215,
+0.237254281862215,
+null
+],
+"Fixed overhead, original design (input)": [
+null,
+1800000,
+6000000,
+16000000,
+32000000,
+55000000,
+null
+],
+"Fixed overhead, lean redesign (input)": [
+null,
+1000000,
+3500000,
+7500000,
+16000000,
+28000000,
+null
+],
+"Fixed overhead incl. team, tech, rent (active design)": [
+null,
+1000000,
+3500000,
+7500000,
+16000000,
+28000000,
+null
+],
+"EBITDA (\u2248 net profit before tax & interest)": [
+null,
+1099558.4,
+6248992,
+26993440,
+75225600,
+154451200,
+null
+],
+"Working capital at year end": [
+null,
+85478.4,
+427392,
+1424640,
+3561600,
+7123200,
+null
+],
+"Finance cost on WC": [
+null,
+15386.112,
+76930.56,
+256435.2,
+641088,
+1282176,
+null
+],
+"Net profit before tax": [
+null,
+1084172.288,
+6172061.44,
+26737004.8,
+74584512,
+153169024,
+null
+],
+"Cumulative cash need (losses + WC)": [
+null,
+85478.4,
+427392,
+1424640,
+3561600,
+7123200,
+null
+],
+"Team size (input)": [
+null,
+3,
+10,
+35,
+80,
+150,
+null
+]
+},
+"Milestones": {
+"Annual revenue target": [
+null,
+10000000,
+100000000,
+1000000000,
+10000000000
+],
+"Kg SOLD per day needed": [
+null,
+1001.60256410256,
+10016.0256410256,
+100160.256410256,
+1001602.56410256
+],
+"Kg BOUGHT per day": [
+null,
+1043.3360042735,
+10433.360042735,
+104333.60042735,
+1043336.0042735
+],
+"B2B buyers needed (at average volume)": [
+null,
+6,
+51,
+501,
+5009
+],
+"Greenhouses needed if 100% greenhouse supply": [
+null,
+70,
+696,
+6956,
+69556
+],
+"Farmers needed at 35% greenhouse / 65% FPO mix": [
+null,
+38,
+380,
+3791,
+37908
+],
+"Clusters (\u2248300 farmers each)": [
+null,
+1,
+2,
+13,
+127
+],
+"9 t truck-trips per day": [
+null,
+1,
+2,
+12,
+116
+],
+"Gross profit per year (active scenario)": [
+null,
+3164062.5,
+31640625,
+316406250,
+3164062500
+],
+"Working capital required": [
+null,
+92898.6378205128,
+928986.378205128,
+9289863.78205128,
+92898637.8205128
+],
+"Team size (estimate, input)": [
+null,
+4,
+15,
+90,
+600
+],
+"Geography (estimate)": [
+null,
+"1-2 clusters near Hyderabad",
+"Hyderabad metro, 4-6 clusters",
+"Telangana + 2 more metros",
+"6-10 states; comparable to Ninjacart today"
+],
+"Reality check: Ninjacart reported \u20b91,634 Cr operating revenue and a \u20b9256 Cr loss in FY25 (PTI, 26 Dec 2025). Scale alone does not make this profitable.": [
+null,
+null,
+null,
+null,
+null
+]
+},
+"errors": []
+}
+}
